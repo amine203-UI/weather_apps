@@ -82,13 +82,11 @@ export default function Home() {
         <p className="footer-text text-sm flex items-center gap-1">
           Made by
           <Image src={"/logo-white.svg"} alt="logo" width={20} height={20} />
-          <a
-            href="https://thecodedealer.com"
-            target="_blank"
+          <p
             className=" text-green-300 font-bold"
           >
-            TheCodeDealer
-          </a>
+            Amine Medjeber
+          </p>
         </p>
       </footer>
     </main>
