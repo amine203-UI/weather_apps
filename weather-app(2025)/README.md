@@ -3,7 +3,7 @@
 Developed by: Amine Medjeber
 A modern weather application built with Next.js, providing real-time weather information with a clean UI and smooth performance.
 
-![Weather App Preview](./weather-app.png)
+![Weather App Preview](./public/weather-app.png)
 
 🚀 Getting Started
 
